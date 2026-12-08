@@ -4,7 +4,7 @@
 
 I build Flutter features from Figma and API integration through testing and store release. At SparkTech Agency I work on authentication, payments and subscriptions, push notifications, and mobile release pipelines.
 
-[Portfolio](https://motasimfuadportfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/motasim-fuad-27949b319/) · [Email](mailto:motasimfuad99@gmail.com)
+[Portfolio](https://motasimfuadportfolio.vercel.app/) · [CV](https://motasimfuadportfolio.vercel.app/resume/Motasim_Fuad_Flutter_Developer_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/motasim-fuad-27949b319/) · [Email](mailto:motasimfuad99@gmail.com)
 
 ## Selected work
 
