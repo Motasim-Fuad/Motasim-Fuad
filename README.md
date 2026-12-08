@@ -8,9 +8,9 @@ I build Flutter features from Figma and API integration through testing and stor
 
 ## Selected work
 
-- **ChatterBee** — AAC communication app. I worked on Firebase Authentication, caregiver flows, and FCM notifications. [App Store](https://apps.apple.com/us/app/chatterbee/id6761066125) · [Google Play](https://play.google.com/store/apps/details?id=com.chatterbee.app)
-- **Ta Pass** — Swedish citizenship test prep. The Flutter app includes timed practice exams, progress tracking, and offline access. [App Store](https://apps.apple.com/us/app/ta-pass-swedish-citizenship/id6799644651) · [Google Play](https://play.google.com/store/apps/details?id=com.tapass.tapass)
-- **HRlynx** — AI-powered HR assistant. I worked on the Flutter integration for multi-persona chat, streamed replies, and token-based authentication. [App Store](https://apps.apple.com/us/app/hrlynx/id6752120098)
+- **ChatterBee** — AAC communication app. I worked on Firebase Authentication, caregiver flows, and FCM notifications. [Caregiver flow case study](https://motasimfuadportfolio.vercel.app/work/chatterbee-caregiver) · [App Store](https://apps.apple.com/us/app/chatterbee/id6761066125) · [Google Play](https://play.google.com/store/apps/details?id=com.chatterbee.app)
+- **Ta Pass** — Swedish citizenship test prep. I built the Flutter app with timed practice exams, progress tracking, and offline access. [App Store](https://apps.apple.com/us/app/ta-pass-swedish-citizenship/id6799644651) · [Google Play](https://play.google.com/store/apps/details?id=com.tapass.tapass)
+- **HRlynx** — AI-powered HR assistant. I built the Flutter client, including multi-persona chat, streamed replies, and token-based authentication. [App Store](https://apps.apple.com/us/app/hrlynx/id6752120098)
 - **ELFIS** — Fabric inspection and quality control. Built a Flutter mobile app and web dashboard with a FastAPI/PostgreSQL backend, role-based workflows, and PDF reports.
 - **MAD Parfumeur** — Public Flutter e-commerce sample with multilingual RTL UI, cart and order flows, and documented staging API integration. [Source and setup](https://github.com/Motasim-Fuad/mad_perfume)
 
